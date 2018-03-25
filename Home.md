@@ -1,1 +1,1 @@
-![Flip Screen Mechanic](https://imgur.com/a/Mdq72)Welcome to the Ultimate-Hero wiki!
+![Flip Screen Mechanic](https://i.imgur.com/bL4Lz4H.gif)Welcome to the Ultimate-Hero wiki!
